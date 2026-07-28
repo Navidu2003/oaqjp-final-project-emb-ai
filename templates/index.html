@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Emotion Detector</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .container { max-width: 600px; margin: auto; padding: 20px; border: 1px solid #ccc; border-radius: 10px; }
+        input[type="text"] { width: 70%; padding: 10px; margin-bottom: 10px; }
+        button { padding: 10px 20px; background-color: #28a745; color: white; border: none; cursor: pointer; border-radius: 5px; }
+        button:hover { background-color: #218838; }
+        #system_response { margin-top: 20px; font-weight: bold; }
+    </style>
+    <script>
+        function RunSentimentAnalysis() {
+            let textToAnalyze = document.getElementById("textToAnalyze").value;
+            let xhttp = new XMLHttpRequest();
+            xhttp.onreadystatechange = function() {
+                if (this.readyState == 4 && this.status == 200) {
+                    document.getElementById("system_response").innerHTML = xhttp.responseText;
+                }
+            };
+            xhttp.open("GET", "/emotionDetector?textToAnalyze=" + encodeURIComponent(textToAnalyze), true);
+            xhttp.send();
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h2>Emotion Detector</h2>
+        <label for="textToAnalyze">Enter text to analyze:</label>
+        <br>
+        <input type="text" id="textToAnalyze" name="textToAnalyze">
+        <button onclick="RunSentimentAnalysis()">Analyze</button>
+        <div id="system_response"></div>
+    </div>
+</body>
+</html>
