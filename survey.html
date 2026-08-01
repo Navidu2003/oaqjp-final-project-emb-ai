@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DepositLK – Understanding Bank Deposit Habits & Needs</title>
+    <style>
+        body {
+            font-family: 'Roboto', Arial, sans-serif;
+            background-color: #f0ebf8;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 640px;
+            padding: 0;
+            overflow: hidden;
+        }
+        .header {
+            background-color: #673ab7;
+            height: 10px;
+        }
+        .content {
+            padding: 30px;
+        }
+        h1 {
+            font-size: 24px;
+            font-weight: 400;
+            margin-bottom: 10px;
+        }
+        p.desc {
+            color: #555;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        .question-card {
+            border: 1px solid #dadce0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 15px;
+            background-color: white;
+        }
+        .question-title {
+            font-size: 16px;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+        .required {
+            color: red;
+        }
+        .option {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        .option input {
+            margin-right: 10px;
+        }
+        .btn-submit {
+            background-color: #673ab7;
+            color: white;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .btn-submit:hover {
+            background-color: #5e35b1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header"></div>
+        <div class="content">
+            <h1>DepositLK – Understanding Bank Deposit Habits & Needs (Survey)</h1>
+            <p class="desc">This survey is part of an academic project (HCI course) exploring how people choose bank deposit accounts in Sri Lanka. Your responses are anonymous and will only be used for research purposes. It takes about 2-3 minutes.</p>
+            <hr style="border: 0; border-top: 1px solid #dadce0; margin-bottom: 20px;">
+            
+            <form id="surveyForm" action="javascript:alert('This is a local mockup form. Submissions are not actually sent anywhere.')">
+                <!-- Sample Question 1 -->
+                <div class="question-card">
+                    <div class="question-title">Age group <span class="required">*</span></div>
+                    <div class="option"><input type="radio" name="age" required> Under 18</div>
+                    <div class="option"><input type="radio" name="age"> 18–25</div>
+                    <div class="option"><input type="radio" name="age"> 26–35</div>
+                    <div class="option"><input type="radio" name="age"> 36–50</div>
+                    <div class="option"><input type="radio" name="age"> 51–65</div>
+                    <div class="option"><input type="radio" name="age"> Above 65</div>
+                </div>
+
+                <!-- Sample Question 2 -->
+                <div class="question-card">
+                    <div class="question-title">Occupation <span class="required">*</span></div>
+                    <div class="option"><input type="radio" name="occ" required> Student</div>
+                    <div class="option"><input type="radio" name="occ"> Employed</div>
+                    <div class="option"><input type="radio" name="occ"> Self-employed</div>
+                    <div class="option"><input type="radio" name="occ"> Retired</div>
+                    <div class="option"><input type="radio" name="occ"> Unemployed</div>
+                </div>
+                
+                <div class="question-card">
+                    <div class="question-title">Do you currently have savings you haven't deposited yet? <span class="required">*</span></div>
+                    <div class="option"><input type="radio" name="sav" required> Yes</div>
+                    <div class="option"><input type="radio" name="sav"> No</div>
+                </div>
+
+                <div class="question-card">
+                    <div class="question-title">Any other requirements, challenges or suggestions you'd like the website to address?</div>
+                    <input type="text" style="width: 100%; padding: 8px; border: none; border-bottom: 1px solid #555; background-color: #f1f3f4;" placeholder="Your answer">
+                </div>
+
+                <button type="submit" class="btn-submit">Submit</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
